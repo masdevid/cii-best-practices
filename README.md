@@ -1,7 +1,5 @@
 # cii-best-practices
 
-[![CI](https://github.com/masdevid/cii-best-practices/actions/workflows/ci.yml/badge.svg)](https://github.com/masdevid/cii-best-practices/actions/workflows/ci.yml)
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/masdevid/cii-best-practices/badge)](https://scorecard.dev/viewer/?uri=github.com/masdevid/cii-best-practices)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.9%2B-blue?logo=python&logoColor=white)](https://www.python.org)
 [![Tests](https://img.shields.io/badge/tests-pytest-6A9F58?logo=pytest&logoColor=white)](tests/)
