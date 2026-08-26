@@ -5,6 +5,7 @@
 [![Tests](https://img.shields.io/badge/tests-pytest-6A9F58?logo=pytest&logoColor=white)](tests/)
 [![Lint](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 [![Agent Skill](https://img.shields.io/badge/agent_skill-Claude_Code_%7C_opencode-7C3AED)](#install)
+[![skills.sh](https://skills.sh/b/masdevid/cii-best-practices)](https://skills.sh/masdevid/cii-best-practices)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 **Agent skill + stdlib-only toolkit to earn [OpenSSF Best Practices badges](https://www.bestpractices.dev)** — the legacy *passing* tier and the newer *OSPS Baseline* — for any project. It analyzes criteria gaps on bestpractices.dev, proposes truthful answers through every official automation channel, and closes the Scorecard `CIIBestPracticesID` code-scanning alert.
