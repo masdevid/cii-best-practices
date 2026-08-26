@@ -1,0 +1,27 @@
+name: Feature request
+description: Suggest an improvement or new capability
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem to solve
+      description: What badge-earning workflow is painful today?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: CLI shape, output format, or skill behavior you'd like.
+    validations:
+      required: true
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Constraints acknowledgment
+      options:
+        - label: This keeps the stdlib-only requirement (no third-party runtime dependencies)
+          required: true
+        - label: This respects bestpractices.dev rate limits (<= 1 req/s) and truthful-by-default gating
+          required: true

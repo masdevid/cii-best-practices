@@ -1,0 +1,38 @@
+name: Bug report
+description: Something broke or behaved unexpectedly
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time. Please include the exact command and full output.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Include the exact command, full stdout/stderr, and what you expected instead.
+      placeholder: python3 skills/cii-best-practices/scripts/cii_criteria.py ...
+    validations:
+      required: true
+  - type: input
+    id: python-version
+    attributes:
+      label: Python version
+      description: Output of `python3 --version`
+      placeholder: "3.11.6"
+    validations:
+      required: true
+  - type: dropdown
+    id: schema
+    attributes:
+      label: Which badge schema?
+      options:
+        - OSPS Baseline (--schema osps)
+        - Legacy metal (--schema metal)
+        - --summary / other
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context

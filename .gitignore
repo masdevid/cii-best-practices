@@ -1,4 +1,16 @@
+# Python
 __pycache__/
 *.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# OS
 .DS_Store
+
+# Per-project working files (never commit real justifications)
 cii_justifications.json
+
+# Generated proposals (review + commit in the TARGET repo, not here)
+.bestpractices.json

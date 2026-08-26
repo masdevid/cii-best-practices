@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: OpenSSF Best Practices API docs
+    url: https://github.com/ossf/best-practices-badge/blob/main/docs/api.md
+    about: REST reads, query parameters, rate limits — check here before reporting API behavior as a bug.
+  - name: Automation proposals docs
+    url: https://github.com/ossf/best-practices-badge/blob/main/docs/automation-proposals.md
+    about: Edit-URL proposal semantics, overrides, visual highlighting.
+  - name: .bestpractices.json docs
+    url: https://github.com/ossf/best-practices-badge/blob/main/docs/bestpractices-json.md
+    about: Repo-file automation semantics, including why `?` placeholders are ignored.
